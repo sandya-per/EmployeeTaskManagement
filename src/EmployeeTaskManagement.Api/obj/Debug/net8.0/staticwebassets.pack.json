@@ -1,0 +1,33 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\Sandhya\\Downloads\\EmployeeTaskManagement\\src\\EmployeeTaskManagement.Api\\wwwroot\\app.js",
+      "PackagePath": "staticwebassets\\app.js"
+    },
+    {
+      "Id": "C:\\Users\\Sandhya\\Downloads\\EmployeeTaskManagement\\src\\EmployeeTaskManagement.Api\\wwwroot\\index.html",
+      "PackagePath": "staticwebassets\\index.html"
+    },
+    {
+      "Id": "C:\\Users\\Sandhya\\Downloads\\EmployeeTaskManagement\\src\\EmployeeTaskManagement.Api\\wwwroot\\styles.css",
+      "PackagePath": "staticwebassets\\styles.css"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.EmployeeTaskManagement.Api.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.EmployeeTaskManagement.Api.props",
+      "PackagePath": "build\\EmployeeTaskManagement.Api.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.EmployeeTaskManagement.Api.props",
+      "PackagePath": "buildMultiTargeting\\EmployeeTaskManagement.Api.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.EmployeeTaskManagement.Api.props",
+      "PackagePath": "buildTransitive\\EmployeeTaskManagement.Api.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

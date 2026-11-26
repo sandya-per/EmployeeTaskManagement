@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\EmployeeTaskManagement.Api.props" />
+</Project>
